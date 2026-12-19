@@ -6,13 +6,14 @@
   </a>
 </p>
 
+my Work In Progress website: https://amintronics.uk/
+my current Project: https://voiceos.amintronics.uk/dashboard
+
 I do software for a living, so in my spare time, I mostly:
 - Listen to music 🎝
 - Do gardening 🌳
 - Enjoy a cup of freshly brewed tea ⛾
-- play with my dog 🐕
-- Play Dota2 🎮
-- Take long drives 🏎️
+- Start new businesses!
 
 <!---
 amtronics/amtronics is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
